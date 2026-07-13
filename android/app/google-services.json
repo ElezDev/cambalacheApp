@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "645199664893",
+    "project_id": "cambalache-71960",
+    "storage_bucket": "cambalache-71960.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645199664893:android:922a03eae7c7f7bfc55094",
+        "android_client_info": {
+          "package_name": "com.cambalache.cambalachate_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy8OR7TjgB1vWiHVCSNuZXpN7VFOLlwPc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
